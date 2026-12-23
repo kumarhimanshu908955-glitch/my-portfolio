@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0d12">
+  <meta name="description" content="Himanshu Kumar is a beginner web developer learning HTML, CSS, and JavaScript through creative projects.">
+  <title>Himanshu Kumar — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation / मुख्य नेविगेशन">
+      <a class="brand" href="#home" aria-label="Himanshu Kumar, home"><span class="brand-mark">H</span><span>Himanshu Kumar</span></a>
+      <div class="nav-links" id="primary-menu">
+        <a href="#about">About / परिचय</a>
+        <a href="#skills">Skills / कौशल</a>
+        <a href="#projects">Projects / प्रोजेक्ट</a>
+        <a href="#contact">Contact / संपर्क</a>
+        <a class="nav-cta" href="#contact">Let’s talk / बात करें <span aria-hidden="true">↗</span></a>
+      </div>
+      <button class="theme-toggle" type="button" aria-label="Switch to light theme" title="Switch to light theme">
+        <svg class="theme-icon icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+        </svg>
+        <svg class="theme-icon icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.2 15.1A8.5 8.5 0 0 1 8.9 3.8 8.5 8.5 0 1 0 20.2 15.1Z"></path>
+        </svg>
+      </button>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-menu" aria-label="Open navigation menu">
+        <span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="ambient-particles" aria-hidden="true">
+        <span class="particle particle-one"></span>
+        <span class="particle particle-two"></span>
+        <span class="particle particle-three"></span>
+        <span class="particle particle-four"></span>
+        <span class="particle particle-five"></span>
+        <span class="particle particle-six"></span>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> ASPIRING WEB DEVELOPER / उभरता वेब डेवलपर</p>
+        <h1>Learning, creating,<br><span>building for the web.</span></h1>
+        <p class="hero-intro">Hi, I’m <strong>Himanshu Kumar</strong> — a beginner web developer passionate about learning technology and creating websites. I’m currently learning HTML, CSS, and JavaScript, and enjoy building creative projects.<span class="translation" lang="hi">नमस्ते, मैं हिमांशु कुमार हूँ—वेब डेवलपमेंट सीख रहा हूँ और वेबसाइट बनाना पसंद करता हूँ। अभी HTML, CSS और JavaScript सीखते हुए रचनात्मक प्रोजेक्ट बना रहा हूँ।</span></p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my projects / मेरे प्रोजेक्ट <span aria-hidden="true">↗</span></a>
+          <a class="text-link" href="#about">About me / परिचय <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="hero-meta"><span>MY GOAL / मेरा लक्ष्य</span><strong>Full Stack Web Developer / फुल स्टैक वेब डेवलपर</strong></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="portrait-card" data-tilt-card>
+          <div class="portrait-glow"></div>
+          <div class="portrait-shape"><img class="portrait-photo" src="profile.jpg" alt="Himanshu Kumar"></div>
+          <div class="portrait-caption"><span class="caption-line"></span><span>LEARNING BY BUILDING<br><strong>सीखते हुए बनाना</strong></span></div>
+        </div>
+        <div class="floating-note note-top"><span class="note-icon">✳</span> Always learning / हमेशा सीखना</div>
+        <div class="floating-note note-bottom"><span class="note-spark">✦</span> Built with curiosity / जिज्ञासा से निर्मित</div>
+        <span class="art-star star-one">✳</span><span class="art-star star-two">✦</span>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track"><span>LEARN BY BUILDING / बनाकर सीखें</span><i>✳</i><span>CREATE WITH CURIOSITY / जिज्ञासा से बनाएँ</span><i>✳</i><span>GROW ONE PROJECT AT A TIME / हर प्रोजेक्ट से आगे बढ़ें</span><i>✳</i><span>LEARN BY BUILDING / बनाकर सीखें</span><i>✳</i><span>CREATE WITH CURIOSITY / जिज्ञासा से बनाएँ</span><i>✳</i><span>GROW ONE PROJECT AT A TIME / हर प्रोजेक्ट से आगे बढ़ें</span><i>✳</i></div>
+    </div>
+
+    <section class="section container about-section" id="about">
+      <div class="section-heading" data-reveal="from-left">
+        <p class="eyebrow">01 / ABOUT ME / मेरे बारे में</p>
+        <h2>Curious by nature,<br><span>building step by step.</span></h2>
+        <p class="heading-translation" lang="hi">जिज्ञासु मन, हर कदम पर कुछ नया बनाना।</p>
+      </div>
+      <div class="about-content" data-reveal="from-right">
+        <p class="about-lead">I’m passionate about technology and web development, and I enjoy learning by making things.<span class="translation" lang="hi">मुझे तकनीक और वेब डेवलपमेंट में रुचि है; नई चीज़ें बनाकर सीखना पसंद है।</span></p>
+        <p class="body-copy">I explore HTML, CSS, and JavaScript through practical projects, creative design, and problem-solving. I’m also interested in programming and AI tools, and I’m working toward becoming a skilled Full Stack Web Developer.<span class="translation" lang="hi">मैं व्यावहारिक प्रोजेक्ट, रचनात्मक डिज़ाइन और समस्या-समाधान के ज़रिए HTML, CSS और JavaScript सीखता हूँ। प्रोग्रामिंग और AI टूल्स में भी मेरी रुचि है; मेरा लक्ष्य एक कुशल Full Stack Web Developer बनना है।</span></p>
+        <a class="text-link" href="#contact">Get in touch / संपर्क करें <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="container">
+        <div class="section-heading skills-heading" data-reveal="fade-up">
+          <div><p class="eyebrow">02 / SKILLS / कौशल</p><h2>Skills I’m growing,<br><span>one step at a time.</span></h2><p class="heading-translation" lang="hi">धीरे-धीरे सीख रहा हूँ, हर कदम पर बेहतर बन रहा हूँ।</p></div>
+          <p class="section-aside">My current toolkit and what I’m learning next.<span class="translation" lang="hi">मेरे मौजूदा कौशल और वे चीज़ें जो मैं आगे सीख रहा हूँ।</span></p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card" data-reveal="fade-up"><span class="skill-number">01</span><span class="skill-icon" aria-hidden="true">✳</span><h3>Web foundations<span class="card-translation" lang="hi">वेब की बुनियाद</span></h3><p>Core web skills I’m building through practice.<span class="translation" lang="hi">अभ्यास से निखार रहे मेरे मुख्य वेब कौशल।</span></p><div class="skill-tags"><span>HTML · Basic</span><span>CSS · Basic</span><span>JavaScript · Beginner</span><span>Responsive design · Beginner</span></div></article>
+          <article class="skill-card" data-reveal="fade-up"><span class="skill-number">02</span><span class="skill-icon" aria-hidden="true">⌘</span><h3>Tools &amp; problem solving<span class="card-translation" lang="hi">टूल्स और समस्या-समाधान</span></h3><p>Everyday tools and beginner-level debugging.<span class="translation" lang="hi">रोज़मर्रा के टूल्स और शुरुआती स्तर की debugging।</span></p><div class="skill-tags"><span>VS Code · Basic</span><span>GitHub Copilot · Basic use</span><span>Debugging · Basic</span><span>Problem solving · Basic</span></div></article>
+          <article class="skill-card" data-reveal="fade-up"><span class="skill-number">03</span><span class="skill-icon" aria-hidden="true">↗</span><h3>Website design<span class="card-translation" lang="hi">वेबसाइट डिज़ाइन</span></h3><p>Exploring visual design while creating websites.<span class="translation" lang="hi">वेबसाइट बनाते हुए विज़ुअल डिज़ाइन सीखना।</span></p><div class="skill-tags"><span>Website design · Beginner</span><span>Creative projects</span></div></article>
+        </div>
+        <div class="learning-panel" data-reveal="fade-up">
+          <h3>Currently learning / अभी सीख रहा हूँ</h3>
+          <ul class="learning-list">
+            <li>Advanced HTML &amp; CSS</li><li>JavaScript programming</li><li>Responsive web design</li><li>Modern UI/UX design</li>
+            <li>JavaScript animations</li><li>Git &amp; GitHub</li><li>AI-assisted coding</li><li>Frontend development</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading projects-heading" data-reveal="fade-up">
+          <p class="eyebrow">03 / SELECTED WORK / चुने हुए प्रोजेक्ट</p>
+          <h2>Learning by making,<br><span>one project at a time.</span></h2>
+          <p class="heading-translation" lang="hi">प्रोजेक्ट बनाकर सीखना—हर बार कुछ नया।</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card" data-reveal="fade-up">
+            <div class="project-topline"><span>01 / GALLERY</span><span class="project-mark" aria-hidden="true">▧</span></div>
+            <h3>Wallpaper Gallery</h3>
+            <p>A responsive gallery for browsing and viewing wallpapers, with a clean grid and image cards.<span class="translation" lang="hi">वॉलपेपर देखने और ब्राउज़ करने के लिए responsive gallery, जिसमें साफ़ grid और image cards हैं।</span></p>
+            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>Responsive Grid</span></div>
+            <p class="project-links-note">Demo and source links not provided yet / Demo और source links अभी उपलब्ध नहीं</p>
+          </article>
+          <article class="project-card" data-reveal="fade-up">
+            <div class="project-topline"><span>02 / GAME</span><span class="project-mark" aria-hidden="true">⌖</span></div>
+            <h3>Gun Game</h3>
+            <p>A browser-based shooting game with interactive gameplay and animations.<span class="translation" lang="hi">Interactive gameplay और animations वाला browser-based shooting game।</span></p>
+            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>DOM</span><span>Game animations</span></div>
+            <p class="project-links-note">Demo and source links not provided yet / Demo और source links अभी उपलब्ध नहीं</p>
+          </article>
+          <article class="project-card" data-reveal="fade-up">
+            <div class="project-topline"><span>03 / PERSONAL</span><span class="project-mark" aria-hidden="true">✳</span></div>
+            <h3>Personal Portfolio</h3>
+            <p>A responsive portfolio featuring my introduction, skills, and projects, with interactive visual effects.<span class="translation" lang="hi">मेरा परिचय, कौशल और प्रोजेक्ट दिखाने वाली responsive portfolio website, जिसमें interactive visual effects हैं।</span></p>
+            <div class="skill-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>CSS animations</span><span>3D transforms</span><span>Intersection Observer</span><span>LocalStorage</span></div>
+            <p class="project-links-note">Demo and source links not provided yet / Demo और source links अभी उपलब्ध नहीं</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div data-reveal="from-left">
+          <p class="eyebrow">04 / CONTACT / संपर्क</p>
+          <h2>Let’s connect<br><span>and keep creating.</span></h2>
+          <p class="heading-translation" lang="hi">जुड़ें, बात करें और मिलकर कुछ बनाएँ।</p>
+          <p class="contact-copy">Have a question or want to talk about a project? Reach out by email or find me online.<span class="translation" lang="hi">कोई सवाल है या किसी प्रोजेक्ट पर बात करनी है? Email से संपर्क करें या मुझे online पाएँ।</span></p>
+        </div>
+        <div class="contact-action" data-reveal="soft-zoom">
+          <a class="button button-light contact-email" href="mailto:kumarhimanshu908955@gmail.com" aria-label="Email Himanshu Kumar">
+            <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m4 7 8 6 8-6"></path></svg>
+            <span>kumarhimanshu908955@gmail.com</span>
+          </a>
+          <p>Email / ईमेल</p>
+          <div class="social-links">
+            <a class="social-link" href="https://github.com/kumarhimanshu908955-glitch" target="_blank" rel="noopener noreferrer">
+              <svg class="social-icon github-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.4 9.4 0 0 1 12 6.72a9.5 9.5 0 0 1 2.5.34c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.95-2.35 4.81-4.58 5.07.36.32.68.94.68 1.9v2.81c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"></path></svg>
+              <span>GitHub</span><span aria-hidden="true">↗</span>
+            </a>
+            <a class="social-link" href="https://www.instagram.com/official.himanshu.xx/" target="_blank" rel="noopener noreferrer">
+              <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="icon-dot" cx="17.5" cy="6.8" r="1"></circle></svg>
+              <span>Instagram</span><span aria-hidden="true">↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <a class="brand" href="#home" aria-label="Himanshu Kumar, home"><span class="brand-mark">H</span><span>Himanshu Kumar</span></a>
+    <div class="footer-socials" aria-label="Social links">
+      <a class="footer-social-link" href="https://github.com/kumarhimanshu908955-glitch" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg class="social-icon github-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.69c-2.78.61-3.37-1.18-3.37-1.18-.45-1.16-1.11-1.47-1.11-1.47-.91-.64.07-.63.07-.63 1 .07 1.53 1.05 1.53 1.05.9 1.58 2.35 1.12 2.92.86.09-.67.35-1.12.64-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.03 1.03-2.75-.1-.26-.45-1.3.1-2.71 0 0 .84-.27 2.75 1.05A9.4 9.4 0 0 1 12 6.72a9.5 9.5 0 0 1 2.5.34c1.91-1.32 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.63 1.03 2.75 0 3.95-2.35 4.81-4.58 5.07.36.32.68.94.68 1.9v2.81c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"></path></svg>
+      </a>
+      <a class="footer-social-link" href="https://www.instagram.com/official.himanshu.xx/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg class="social-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="icon-dot" cx="17.5" cy="6.8" r="1"></circle></svg>
+      </a>
+    </div>
+    <p>© <span id="current-year"></span> Himanshu Kumar</p>
+  </footer>
+  <div class="custom-cursor" aria-hidden="true">
+    <span class="cursor-glow"></span>
+    <span class="cursor-ring"></span>
+    <span class="cursor-dot"></span>
+  </div>
+</body>
+</html>
